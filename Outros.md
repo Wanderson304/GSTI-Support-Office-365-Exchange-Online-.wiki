@@ -11,3 +11,16 @@
 [Configurar o **DMARC** para validar o domínio De endereço para remetentes no Microsoft 365](https://learn.microsoft.com/pt-br/microsoft-365/security/office-365-security/email-authentication-dmarc-configure?view=o365-worldwide) <br>
 [Limites do Exchange Online](https://learn.microsoft.com/pt-br/office365/servicedescriptions/exchange-online-service-description/exchange-online-limits#address-book-limits-1?azure-portal=true) - [[TOP]] <br>
 [Bloquear recebimento de e-mail por localização geografica](https://techcommunity.microsoft.com/t5/exchange-team-blog/spam-email-and-office-365-environment-connection-and-content/ba-p/585893) [[TOP]] <br>
+
+Comandos para forçar a ativação do DKIM, isso após habilita-lo no provedor de dns e no portal do Office 365 <br>
+
+1 - Abra o PowerShell como Administrador. <br>
+2 - Rode os comandos: <br>
+•	Set-ExecutionPolicy RemoteSigned <br>
+•	Install-Module -Name ExchangeOnlineManagement <br>
+•	Connect-ExchangeOnline (conecte com uma conta de administrador) <br>
+•	Get-DkimSigningConfig -Identity bravogrc.com | Format-List Selector1CNAME, Selector2CNAME <br>
+ 
+Nos envie por favor o resultado dos testes, ou, em caso positivo, nos confirme que ele retorna o valor do selector1 e selector2 iguais aos configurados. <br>Em caso positivo, ele realmente ja estará configurado corretamente. <br>
+
+
