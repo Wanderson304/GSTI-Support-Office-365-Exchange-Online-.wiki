@@ -19,3 +19,8 @@ Associado a [PowerShell Exchange Online](https://github.com/Wanderson304/GSTI-Su
 [Learn Microsoft Exchange Server and Hybrid, Office 365 & DAG](https://www.udemy.com/course/learn-microsoft-exchange-server-beginner-to-master/) <br>
 [MS-203: Administrador de E-mail do Microsoft 365](https://pay.hotmart.com/M71548561T?checkoutMode=10&off=g7z3qwnj&utm_source=WhatsApp&utm_medium=WhatsApp&utm_term=WhatsApp&utm_content=WhatsApp&utm_campaign=WhatsApp&sck=WhatsApp&bid=1710527662352) <br>
 
+**Séries**
+
+[Office 365 Administration |](https://www.youtube.com/playlist?list=PL5oyXP-xEiGBt94O8rfGtJT2yfkjiRY2W) - [[TOP]] <br>
+[Office 365 Administration | Exchang](https://www.youtube.com/playlist?list=PL5oyXP-xEiGBt94O8rfGtJT2yfkjiRY2W) - [[TOP]] <br>
+[Exchange Server 2019 + Exchange Hybrid - Full Series](https://www.youtube.com/watch?v=Ye4kGuKnXqQ&list=PL5oyXP-xEiGAlrOJimtH9xppVX7ZVrNIq) <br>
