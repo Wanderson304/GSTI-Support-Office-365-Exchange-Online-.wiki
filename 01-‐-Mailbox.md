@@ -1,7 +1,5 @@
 **Mailbox**
 
-**Mailbox**
-
 [[Microsoft 365 - Entenda a diferença entre Listas, Caixas Compartilhadas, Grupos e Equipes]](https://www.youtube.com/watch?v=khHV3kJ37Pw) <br>
 [How to Export an Office 365 Mailbox to PST – [Step-by-Step]](https://lazyadmin.nl/office-365/export-office-365-mailbox-to-pst/) <br>
 [Export Microsoft 365 mailboxes to PST with PowerShell](https://www.codetwo.com/admins-blog/export-microsoft-365-mailboxes-to-pst-powershell/) <br>
