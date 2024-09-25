@@ -1,6 +1,6 @@
 **Formação**
 
-Associado a [office 365](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/1.-0-Forma%C3%A7%C3%A3o---Office-365) <br>
+Associado a [Formação office 365](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/) <br>
 Associado a [Exchange Server](https://github.com/Wanderson304/GSTI-Software-Colabora-o-e-App/wiki/1---Forma%C3%A7%C3%A3o) <br>
 Associado a [PowerShell Exchange Online](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/4.0-PowerShell-Exchange-Online) <br>
 
