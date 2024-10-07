@@ -1,8 +1,5 @@
 **Formação**
 
-[Doc ]() <br>
-[Doc Limites do Exchange Online](https://learn.microsoft.com/pt-br/office365/servicedescriptions/exchange-online-service-description/exchange-online-limits#address-book-limits-1?azure-portal=true) <br>
-
 Associado a [Formação office 365](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/) <br>
 Associado a [Exchange Server](https://github.com/Wanderson304/GSTI-Software-Colabora-o-e-App/wiki/1---Forma%C3%A7%C3%A3o) <br>
 Associado a [PowerShell Exchange Online](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/4.0-PowerShell-Exchange-Online) <br>
