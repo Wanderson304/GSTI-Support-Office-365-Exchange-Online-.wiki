@@ -11,6 +11,7 @@
 [Configurar o **DMARC** para validar o domínio De endereço para remetentes no Microsoft 365](https://learn.microsoft.com/pt-br/microsoft-365/security/office-365-security/email-authentication-dmarc-configure?view=o365-worldwide) <br>
 [Limites do Exchange Online](https://learn.microsoft.com/pt-br/office365/servicedescriptions/exchange-online-service-description/exchange-online-limits#address-book-limits-1?azure-portal=true) - [[TOP]] <br>
 [Bloquear recebimento de e-mail por localização geografica](https://techcommunity.microsoft.com/t5/exchange-team-blog/spam-email-and-office-365-environment-connection-and-content/ba-p/585893) [[TOP]] <br>
+[Como adicionar um remetente confiável no Microsoft 365 [e bloquear remetentes nominais também]](https://www.eduardopopovici.com/2024/10/como-adicionar-um-remetente-confiavel.html) <br>
 
 Comandos para forçar a ativação do DKIM, isso após habilita-lo no provedor de dns e no portal do Office 365 <br>
 
