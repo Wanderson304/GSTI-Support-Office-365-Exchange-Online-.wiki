@@ -10,8 +10,6 @@ Associado a [PowerShell Exchange Online](https://github.com/Wanderson304/GSTI-Su
 
 **Séries**
 
-[Office 365 Administration |](https://www.youtube.com/playlist?list=PL5oyXP-xEiGBt94O8rfGtJT2yfkjiRY2W) - [[TOP]] <br>
-[Office 365 Administration | Exchang](https://www.youtube.com/playlist?list=PL5oyXP-xEiGBt94O8rfGtJT2yfkjiRY2W) - [[TOP]] <br>
 [Exchange Server 2019 + Exchange Hybrid - Full Series](https://www.youtube.com/watch?v=Ye4kGuKnXqQ&list=PL5oyXP-xEiGAlrOJimtH9xppVX7ZVrNIq) <br>
 
 **Outros**
