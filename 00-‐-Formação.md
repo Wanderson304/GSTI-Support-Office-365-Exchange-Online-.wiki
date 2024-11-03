@@ -16,4 +16,4 @@ Associado a [PowerShell Exchange Online](https://github.com/Wanderson304/GSTI-Su
 **Outros**
 
 [Learn Microsoft Exchange Server and Hybrid, Office 365 & DAG](https://www.udemy.com/course/learn-microsoft-exchange-server-beginner-to-master/) <br>
-[Definindo a lista global de remetentes bloqueados e confiáveis no Exchange Online](Definindo a lista global de remetentes bloqueados e confiáveis no Exchange Online: ) <br>
+[Definindo a lista global de remetentes bloqueados e confiáveis no Exchange Online](https://www.youtube.com/watch?v=2kPh0yTxN5Y&feature=youtu.be) <br>
