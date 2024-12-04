@@ -15,6 +15,7 @@ Associado a [PowerShell Exchange Online](https://github.com/Wanderson304/GSTI-Su
 
 **Outros**
 
+[Definir messagem de e-mail externo](How to Add External Email Warning Message – Prevent Email Spoofing in Office 365) <br>
 [Learn Microsoft Exchange Server and Hybrid, Office 365 & DAG](https://www.udemy.com/course/learn-microsoft-exchange-server-beginner-to-master/) <br>
 [Definindo a lista global de remetentes bloqueados e confiáveis no Exchange Online](https://www.youtube.com/watch?v=2kPh0yTxN5Y&feature=youtu.be) <br>
 [Definindo limites de destinatários personalizados para caixas de correio do Exchange Online](https://office365itpros.com/2020/01/17/custom-recipient-limits-exo/) <br>
