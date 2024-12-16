@@ -6,7 +6,9 @@ Associado a [PowerShell Exchange Online](https://github.com/Wanderson304/GSTI-Su
 
 [Explorar o Exchange Online como Administrador do Microsoft 365 Enterprise](https://learn.microsoft.com/pt-br/training/modules/explore-exchange-online/) - OK <br>
 [Ms-203 Planejar e gerenciar fluxo de e-mail](https://learn.microsoft.com/pt-br/training/paths/manage-troubleshoot-mail-flow-microsoft-365/) - OK <br>
-[Manage Exchange Online by using Windows PowerShel](https://learn.microsoft.com/en-us/training/modules/manage-exchange-online-use-windows-powershell/) - ... <br>
+[Gerenciar serviços do Microsoft 365 usando o Windows PowerShell](https://learn.microsoft.com/pt-br/training/paths/manage-microsoft-365-services-use-windows-powershell/) / Gerenciar usuários, grupos e licenças no Microsoft Entra ID usando o Windows PowerShell - ...  <br>
+
+
 [MS-203: Administrador de E-mail do Microsoft 365](https://pay.hotmart.com/M71548561T?checkoutMode=10&off=g7z3qwnj&utm_source=WhatsApp&utm_medium=WhatsApp&utm_term=WhatsApp&utm_content=WhatsApp&utm_campaign=WhatsApp&sck=WhatsApp&bid=1710527662352) <br>
 
 **Séries**
