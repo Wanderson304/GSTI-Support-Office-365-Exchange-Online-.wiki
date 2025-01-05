@@ -22,3 +22,4 @@ Associado a [PowerShell Exchange Online](https://github.com/Wanderson304/GSTI-Su
 [Script Identificar e bloquear encaminhamento de e-mail externo no Exchange Online usando o PowerShell](https://o365reports.com/2024/07/23/identify-and-block-external-email-forwarding-in-exo-using-powershell/) - [[TOP]] <br>
 [Abrir Caixa de Correio Compartilhada no Outlook Web](https://www.youtube.com/watch?v=ZNLGsSn31T4) <br>
 [Abrir Caixa de Correio Compartilhada no Outlook Desktop](https://mprjemnuvem.mprj.mp.br/treinamento/outlook/acessar-sua-caixa-compartilhada) <br>
+[Abrir Caixa de Correio Compartilhada no Outlook for Mac](https://www.youtube.com/watch?v=si_kXqHSXds) <br>
