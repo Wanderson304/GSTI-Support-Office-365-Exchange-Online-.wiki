@@ -20,4 +20,5 @@ Associado a [PowerShell Exchange Online](https://github.com/Wanderson304/GSTI-Su
 [Definindo a lista global de remetentes bloqueados e confiáveis no Exchange Online](https://www.youtube.com/watch?v=2kPh0yTxN5Y&feature=youtu.be) <br>
 [Definindo limites de destinatários personalizados para caixas de correio do Exchange Online](https://office365itpros.com/2020/01/17/custom-recipient-limits-exo/) <br>
 [Script Identificar e bloquear encaminhamento de e-mail externo no Exchange Online usando o PowerShell](https://o365reports.com/2024/07/23/identify-and-block-external-email-forwarding-in-exo-using-powershell/) - [[TOP]] <br>
-[Abrir Caixa de Correio Compartilhada do Exchange Online na estrutura de caixas do seu Outlook Web](https://www.youtube.com/watch?v=ZNLGsSn31T4) <br>
+[Abrir Caixa de Correio Compartilhada no Outlook Web](https://www.youtube.com/watch?v=ZNLGsSn31T4) <br>
+[Abrir Caixa de Correio Compartilhada no Outlook Desktop](https://mprjemnuvem.mprj.mp.br/treinamento/outlook/acessar-sua-caixa-compartilhada) <br>
