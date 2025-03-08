@@ -8,6 +8,7 @@ Associado a [PowerShell Exchange Online](https://github.com/Wanderson304/GSTI-Su
 [Ms-203 Planejar e gerenciar fluxo de e-mail](https://learn.microsoft.com/pt-br/training/paths/manage-troubleshoot-mail-flow-microsoft-365/) - OK <br>
 [Gerenciar o Exchange Online usando o Windows PowerShell](https://learn.microsoft.com/pt-br/training/modules/manage-exchange-online-use-windows-powershell/) - OK<br>
 [MS-203: Administrador de E-mail do Microsoft 365](https://certificacao-ms-203.club.hotmart.com/lesson/k7Qb60jkOy/planejar-e-gerenciar-o-acesso-do-cliente) - Modulo 3 - ...   <br>
+[Microsoft 365 Messaging Admin Exchange Online Course w/ SIMS](https://www.udemy.com/course/microsoft-365-messenger-administrator-exchange-course/?couponCode=KEEPLEARNINGBR) <br>
 
 **Séries**
 
