@@ -9,6 +9,7 @@ Associado a [PowerShell Exchange Online](https://github.com/Wanderson304/GSTI-Su
 [Gerenciar o Exchange Online usando o Windows PowerShell](https://learn.microsoft.com/pt-br/training/modules/manage-exchange-online-use-windows-powershell/) - OK<br>
 [MS-203: Administrador de E-mail do Microsoft 365](https://certificacao-ms-203.club.hotmart.com/lesson/k7Qb60jkOy/planejar-e-gerenciar-o-acesso-do-cliente) - Modulo 3 - ...   <br>
 [Microsoft 365 Messaging Admin Exchange Online Course w/ SIMS](https://www.udemy.com/course/microsoft-365-messenger-administrator-exchange-course/?couponCode=KEEPLEARNINGBR) <br>
+[Implantando e Administrando o Microsoft Exchange Server 2019](https://www.udemy.com/course/administrando-o-microsoft-exchange-server-2019/?utm_source=adwords&utm_medium=udemyads&utm_campaign=MX_FF-CONV_BR_Search-NB_DSA_GammaCatchall_la.PT_Google&campaigntype=Search&portfolio=Brazil&language=PT&product=Course&test=&audience=DSA&topic=&priority=Gamma&funnel=Conversion&utm_content=&utm_term=_._ag_171903008064_._ad_706479958704_._kw__._de_c_._dm__._pl__._ti_dsa-1456167871416_._li_1031811_._pd__._&matchtype=&gad_source=1&gclid=CjwKCAjwzMi_BhACEiwAX4YZUEG8NauDU6VkchjLfagZXy9DbfEmMJsOSlgiEa2JLtpUsGVFvnBxIRoC_rwQAvD_BwE) <br>
 
 **Séries**
 
