@@ -9,7 +9,7 @@ Associado a [PowerShell Exchange Online](https://github.com/Wanderson304/GSTI-Su
 [Gerenciar o Exchange Online usando o Windows PowerShell](https://learn.microsoft.com/pt-br/training/modules/manage-exchange-online-use-windows-powershell/) - OK<br>
 [MS-203: Administrador de E-mail do Microsoft 365](https://certificacao-ms-203.club.hotmart.com/lesson/k7Qb60jkOy/planejar-e-gerenciar-o-acesso-do-cliente) - OK   <br>
 [Implantando e Administrando o Microsoft Exchange Server 2019](https://www.udemy.com/course/administrando-o-microsoft-exchange-server-2019/) - Aki Treinamento - [[Já está pago na Hotmart]] <br>
-
+[Busque treinamentos e mentoria de migração]() - [[TOP]] <br>
 
 **Séries**
 
