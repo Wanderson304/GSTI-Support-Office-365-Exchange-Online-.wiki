@@ -26,3 +26,4 @@ Associado a [PowerShell Exchange Online](https://github.com/Wanderson304/GSTI-Su
 [Abrir Caixa de Correio Compartilhada no Outlook Desktop](https://mprjemnuvem.mprj.mp.br/treinamento/outlook/acessar-sua-caixa-compartilhada) <br>
 [Abrir Caixa de Correio Compartilhada no Outlook for Mac](https://www.youtube.com/watch?v=si_kXqHSXds) <br>
 [Como Exportar E-mails para um PST dentro do Painel do Microsoft 365](https://www.youtube.com/watch?v=IXhc6I-TD14) <br>
+[Como importar PST para o Microsoft 365 (Exchange Online)](https://www.youtube.com/watch?v=NPv0jq8sFqI&t=70s) <br>
