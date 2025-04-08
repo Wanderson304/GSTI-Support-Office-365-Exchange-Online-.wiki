@@ -8,6 +8,7 @@ Associado a [PowerShell Exchange Online](https://github.com/Wanderson304/GSTI-Su
 [Ms-203 Planejar e gerenciar fluxo de e-mail](https://learn.microsoft.com/pt-br/training/paths/manage-troubleshoot-mail-flow-microsoft-365/) - OK <br>
 [Gerenciar o Exchange Online usando o Windows PowerShell](https://learn.microsoft.com/pt-br/training/modules/manage-exchange-online-use-windows-powershell/) - OK<br>
 [MS-203: Administrador de E-mail do Microsoft 365](https://certificacao-ms-203.club.hotmart.com/lesson/k7Qb60jkOy/planejar-e-gerenciar-o-acesso-do-cliente) - OK   <br>
+[Microsoft Exchange On-line](https://leires.ticto.club/content/16672/module/77996/lesson/207063) <br>
 [Implantando e Administrando o Microsoft Exchange Server 2019](https://www.udemy.com/course/administrando-o-microsoft-exchange-server-2019/) - Aki Treinamento - [[Já está pago na Hotmart]] <br>
 [Siga para Migração](https://github.com/Wanderson304/GSTI-Support-Office-365-Migracao/wiki/Exchange-server-local-para-Office-365) <br>
 [Busque treinamentos e mentórias de migração]() - [[Muito importante]] <br>
