@@ -33,8 +33,10 @@ Associado a [PowerShell Exchange Online](https://github.com/Wanderson304/GSTI-Su
 **Anotações e Limitações**
 
 - Limitação de delegação de acesso a múltiplas caixas <br>
-Para um único e-mail/Outlook Desktop ter acesso a mais de uma (1) caixa compartilhada ou de usuário é necessário desativar o cache de e-mail do Outlook desktop, poiso arquivo de .OST do Outlook desktop suporta apenas 50GB. Com Isso o Outlook fica conectado direto ao servidor de e-mail e não precisa do Cache local.
+Para um único e-mail/Outlook Desktop ter acesso a mais de uma (1) caixa compartilhada ou de usuário é necessário desativar o cache de e-mail do Outlook desktop, poiso arquivo de .OST do Outlook desktop suporta apenas 50GB. Com Isso o Outlook fica conectado direto ao servidor de e-mail e não precisa do Cache local. <br>
+[Saiba mais aqui](https://support.microsoft.com/en-us/office/turn-on-cached-exchange-mode-7885af08-9a60-4ec3-850a-e221c1ed0c1c) <br>
 
 - Sempre habilitar o recurso MessageCopyForSentAsEnabled <br>
 Ativar esse recurso em caixa compartilhada. Com isso sempre que um user enviar um e-mail de uma caixa compartilhada a mensagem ficar nos enviados 
-da caixa compartilhada e nos enviados do usuário. Isso ajuda em Auditórias futuras.
+da caixa compartilhada e nos enviados do usuário. Isso ajuda em Auditórias futuras. <br>
+[Saiba mais aqui](https://learn.microsoft.com/en-us/exchange/recipients-in-exchange-online/manage-user-mailboxes/automatically-save-sent-items-in-delegator-s-mailbox) <br>
