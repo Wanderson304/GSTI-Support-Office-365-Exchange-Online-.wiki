@@ -12,6 +12,10 @@
 [Aula #09 - Deep Dive Anti-Spam no Microsoft 365](https://www.youtube.com/watch?v=m5wiCboMG7o&t=59s) - 00:40:00 <br>
 [Definindo a lista global de remetentes bloqueados e confiáveis no Exchange Online](https://www.youtube.com/watch?v=2kPh0yTxN5Y&feature=youtu.be) <br>
 
+**Outros**
+
+[permite encaminhamento para domínio externo](https://jasoncoltrin.com/2021/12/20/how-to-fix-550-5-7-520-access-denied-your-organization-does-not-allow-external-forwarding/) - [[IMPORTANTE]]<br> 
+
 Comandos para forçar a ativação do DKIM, isso após habilita-lo no provedor de dns e no portal do Office 365: <br>
 
 1 - Abra o PowerShell como Administrador. <br>
