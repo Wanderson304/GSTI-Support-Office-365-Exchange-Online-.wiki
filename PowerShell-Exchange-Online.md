@@ -7,6 +7,7 @@ Associado a [PowerShell](https://github.com/Wanderson304/PowerShell/wiki/1.0-For
 Associado a [Microsoft Graph PowerShell](https://github.com/Wanderson304/Microsoft-Graph-PowerShell/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 
 [Instalar modulo PowerShell - ONline](https://www.powershellgallery.com/packages/ExchangeOnlineManagement/2.0.5) <br>
+[Connect to Exchange Online PowerShell](https://learn.microsoft.com/en-us/powershell/exchange/connect-to-exchange-online-powershell?view=exchange-ps) <br>
 [Gerenciando o Office 365 via PowerShell](https://www.youtube.com/watch?v=Ydce0GDvlVo&t=4s) <br>
 [Como podemos gerir o Microsoft 365 via PowerShell? Primeiros passos](https://www.youtube.com/watch?v=gnnetjU6j5c) <br>
 
