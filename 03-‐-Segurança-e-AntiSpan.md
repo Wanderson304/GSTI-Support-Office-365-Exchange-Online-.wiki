@@ -11,3 +11,14 @@
 [Exchange Online lista rementente/dominio confiavel/whitelist](https://www.youtube.com/watch?v=6Fxr7wEm8X4&list=PLHam2S7509zIgcHlX1rNHQf2mkQJey9fw&index=19) - [[TOP]] <br>
 [Aula #09 - Deep Dive Anti-Spam no Microsoft 365](https://www.youtube.com/watch?v=m5wiCboMG7o&t=59s) - 00:40:00 <br>
 [Definindo a lista global de remetentes bloqueados e confiáveis no Exchange Online](https://www.youtube.com/watch?v=2kPh0yTxN5Y&feature=youtu.be) <br>
+
+Comandos para forçar a ativação do DKIM, isso após habilita-lo no provedor de dns e no portal do Office 365: <br>
+
+1 - Abra o PowerShell como Administrador. <br>
+2 - Rode os comandos: <br>
+•	Set-ExecutionPolicy RemoteSigned <br>
+•	Install-Module -Name ExchangeOnlineManagement <br>
+•	Connect-ExchangeOnline (conecte com uma conta de administrador) <br>
+•	Get-DkimSigningConfig -Identity bravogrc.com | Format-List Selector1CNAME, Selector2CNAME <br>
+ 
+Nos envie por favor o resultado dos testes, ou, em caso positivo, nos confirme que ele retorna o valor do selector1 e selector2 iguais aos configurados. <br>Em caso positivo, ele realmente ja estará configurado corretamente. <br>
