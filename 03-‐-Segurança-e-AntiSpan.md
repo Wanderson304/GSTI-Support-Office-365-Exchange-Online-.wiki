@@ -28,6 +28,16 @@
 [Como adicionar um remetente confiável no Microsoft 365 [e bloquear remetentes nominais também]](https://www.eduardopopovici.com/2024/10/como-adicionar-um-remetente-confiavel.html) <br>
 [Permite encaminhamento para domínio externo](https://jasoncoltrin.com/2021/12/20/how-to-fix-550-5-7-520-access-denied-your-organization-does-not-allow-external-forwarding/) - [[IMPORTANTE]]<br> 
 
+[Use DMARC to validate email](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/email-authentication-dmarc-configure?view=o365-worldwide) <br>
+[Serie sobre DMARC Policy to Reject or Quarantine](https://www.valimail.com/email-security-best-practices/how-to-configure-dmarc-policy-to-reject-or-quarantine/#:~:text=The%20warning%20%E2%80%9CDMARC%20quarantine%20reject,or%20reject%20non%2Dcompliant%20mail.) <br>
+[How do I fix “DMARC Policy is Not Enabled” in 2024?](https://powerdmarc.com/dmarc-policy-not-enabled/) <br>
+[Tutorial: implementação recomendada do DMARC](https://support.google.com/a/answer/10032473?hl=pt-BR) <br>
+[Atualizar chaves DKIM de 1024 bits para chaves de 2048 bits no Microsoft 365](https://www.alitajran.com/upgrade-dkim-1024-bit-keys-to-2048-bit-keys/) - [[TOP]] <br>
+[Como atualizar chave DKIM de 1024 para 2048 no Exchange Online](https://www.linkedin.com/pulse/como-atualizar-chave-dkim-de-1024-para-2048-exchange-online-bechara-katdf/?trackingId=O7TdX%2FJI9tbSziCmQiTXDg%3D%3D) - [[TOP]] <br>
+
+[Como configurar DMARC no Exchange Online - parte 1](https://www.youtube.com/watch?v=x9Numy2fhWA) <br>
+[Como configurar DMARC no Exchange Online - parte 2](https://www.youtube.com/watch?v=mDtOeitQogk) <br>
+
 Comandos para forçar a ativação do DKIM, isso após habilita-lo no provedor de dns e no portal do Office 365: <br>
 
 1 - Abra o PowerShell como Administrador. <br>
