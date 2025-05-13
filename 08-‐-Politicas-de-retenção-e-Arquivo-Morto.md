@@ -2,6 +2,8 @@
 
 [Doc geral](https://learn.microsoft.com/pt-br/exchange/security-and-compliance/messaging-records-management/create-a-retention-policy) <br>
 
+Associado a [Microsoft Purview](https://github.com/Wanderson304/Microsoft-Purview/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
+
 [O que é arquivamento de expansão automática no Microsoft 365 e como habilitar [2023]](https://www.youtube.com/watch?v=ndPSYwMtCBg&t=57s) <br>
 [Webcast - Exchange Server e a Retenção de Litígio Local e na Nuvem [canal Prof. Finet]](https://www.youtube.com/watch?v=OFEwXhTmRIY) <br>
 [Retention Policies](https://www.youtube.com/watch?v=pGYrvEWmvDY) <br>
