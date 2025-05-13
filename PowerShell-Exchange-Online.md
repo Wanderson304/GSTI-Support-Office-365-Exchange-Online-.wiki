@@ -1,6 +1,6 @@
 **PowerShell Exchange Online**
 
-[Doc Exchange On-line PowerShell](https://docs.microsoft.com/pt-br/powershell/exchange/disable-access-to-exchange-online-powershell?view=exchange-ps) <br>
+[Doc Exchange On-line PowerShell](https://learn.microsoft.com/en-us/powershell/exchange/?view=exchange-ps)<br>
 [Doc Microsoft Graph PowerShell: gerenciamento de usuários sem esforço no Microsoft 365](https://m365scripts.com/microsoft365/manage-microsoft-365-users-microsoft-graph-powershell/#:~:text=To%20create%20a%20new%20user,'New%2DMgUser'%20cmdlet.&text=The%20above%20cmdlet%20creates%20a,in%2C%20use%20the%20below%20command.) <br>
 
 Associado a [PowerShell](https://github.com/Wanderson304/PowerShell/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
