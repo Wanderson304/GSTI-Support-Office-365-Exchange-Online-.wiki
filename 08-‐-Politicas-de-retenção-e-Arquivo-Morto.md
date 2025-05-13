@@ -9,7 +9,7 @@ Associado a [Microsoft Purview](https://github.com/Wanderson304/Microsoft-Purvie
 [Retention Policies](https://www.youtube.com/watch?v=pGYrvEWmvDY) <br>
 [O que é retenção de litígio e como habilitar no Microsoft 365 [ATUALIZADO 2023]](https://www.youtube.com/watch?v=7mOmrGi0pjI&t=77s) 
 <br>
-[Armazenamento de E-mails com Arquivo Morto e Arquivamento de Expansão Automática](https://www.youtube.com/watch?v=qfjtyN6SmSU&list=PLHam2S7509zKJ8B8HJk8bQbjZOvNfWT2m&index=2) <br>
+[Armazenamento de E-mails com Arquivo Morto e Arquivamento de Expansão Automática](https://www.youtube.com/watch?v=qfjtyN6SmSU&list=PLHam2S7509zKJ8B8HJk8bQbjZOvNfWT2m&index=2) - [[TOP]] <br>
 
 **Arquivo Morto (Archive)**
 
