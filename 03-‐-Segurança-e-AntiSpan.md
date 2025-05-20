@@ -40,7 +40,17 @@
 [Como configurar DMARC no Exchange Online - parte 1](https://www.youtube.com/watch?v=x9Numy2fhWA) <br>
 [Como configurar DMARC no Exchange Online - parte 2](https://www.youtube.com/watch?v=mDtOeitQogk) <br>
 [Como configurar DMARC no Exchange Online - parte 2](https://www.youtube.com/watch?v=n61VzwfThrI&list=PLHam2S7509zKJ8B8HJk8bQbjZOvNfWT2m&index=3) - 
- [[2025]] <br>
+[[2025]] <br>
+
+[Use DMARC to validate email](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/email-authentication-dmarc-configure?view=o365-worldwide) <br>
+[Serie sobre DMARC Policy to Reject or Quarantine](https://www.valimail.com/email-security-best-practices/how-to-configure-dmarc-policy-to-reject-or-quarantine/#:~:text=The%20warning%20%E2%80%9CDMARC%20quarantine%20reject,or%20reject%20non%2Dcompliant%20mail.) <br>
+[How do I fix “DMARC Policy is Not Enabled” in 2024?](https://powerdmarc.com/dmarc-policy-not-enabled/) <br>
+[Tutorial: implementação recomendada do DMARC](https://support.google.com/a/answer/10032473?hl=pt-BR) <br>
+[Atualizar chaves DKIM de 1024 bits para chaves de 2048 bits no Microsoft 365](https://www.alitajran.com/upgrade-dkim-1024-bit-keys-to-2048-bit-keys/) - [[TOP]] <br>
+[Como atualizar chave DKIM de 1024 para 2048 no Exchange Online](https://www.linkedin.com/pulse/como-atualizar-chave-dkim-de-1024-para-2048-exchange-online-bechara-katdf/?trackingId=O7TdX%2FJI9tbSziCmQiTXDg%3D%3D) - [[TOP]] <br>
+
+[Como configurar DMARC no Exchange Online - parte 1](https://www.youtube.com/watch?v=x9Numy2fhWA) <br>
+[Como configurar DMARC no Exchange Online - parte 2](https://www.youtube.com/watch?v=mDtOeitQogk) <br>
 
 Comandos para forçar a ativação do DKIM, isso após habilita-lo no provedor de dns e no portal do Office 365: <br>
 
