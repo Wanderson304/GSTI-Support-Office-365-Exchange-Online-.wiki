@@ -39,7 +39,8 @@
 
 [Como configurar DMARC no Exchange Online - parte 1](https://www.youtube.com/watch?v=x9Numy2fhWA) <br>
 [Como configurar DMARC no Exchange Online - parte 2](https://www.youtube.com/watch?v=mDtOeitQogk) <br>
-[Como configurar DMARC no Exchange Online - parte 2](https://www.youtube.com/watch?v=n61VzwfThrI&list=PLHam2S7509zKJ8B8HJk8bQbjZOvNfWT2m&index=3) <br>
+[Como configurar DMARC no Exchange Online - parte 2](https://www.youtube.com/watch?v=n61VzwfThrI&list=PLHam2S7509zKJ8B8HJk8bQbjZOvNfWT2m&index=3) - 
+ [[2025]] <br>
 
 Comandos para forçar a ativação do DKIM, isso após habilita-lo no provedor de dns e no portal do Office 365: <br>
 
