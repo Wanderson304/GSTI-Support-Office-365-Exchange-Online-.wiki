@@ -1,6 +1,7 @@
 **Ferramentas**
 
-[Exchange Server – Scripts e ferramentas para monitoração e administração do ambiente](https://blogdolopez.com/2015/09/03/exchange-server-scripts-e-)
+- [Exchange Server – Scripts e ferramentas para monitoração e administração do ambiente](https://blogdolopez.com/2015/09/03/exchange-server-scripts-e-)
+- [Easydmarc](https://easydmarc.com/) - Verificação SPF, DKIM e DMARC<br>
 - [Azure Websites](https://mha.azurewebsites.net/) - Analisar cabeçalho de e-mail <br>
 - [Powerdmarc](https://powerdmarc.com/pt/dkim-record-lookup/) - Consultar propagação [[ DKIM ]]<br>
 - [MXtoolbox DMARC](https://mxtoolbox.com/dmarc.aspx) - Consultar propagação [[ DMARC]] - [Politicas](https://support.google.com/a/answer/10032473?hl=pt-BR)<br>
