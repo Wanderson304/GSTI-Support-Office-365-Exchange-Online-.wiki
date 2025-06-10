@@ -30,7 +30,7 @@ Associado a [PowerShell Exchange Online](https://github.com/Wanderson304/GSTI-Su
 [Como Exportar E-mails para um PST dentro do Painel do Microsoft 365](https://www.youtube.com/watch?v=IXhc6I-TD14) - [[TOP]]<br>
 [Como importar PST para o Microsoft 365 (Exchange Online)](https://www.youtube.com/watch?v=NPv0jq8sFqI&t=70s) - [[TOP]] <br>
 [Como converter caixa de correio no Exchange Online](https://learn.microsoft.com/pt-br/exchange/recipients-in-exchange-online/manage-user-mailboxes/convert-a-mailbox) - [[TOP]] <br>
-[Configuração Completa do Exchange Online do Zero ao Avançado](https://www.youtube.com/watch?v=MDSutGz6Ank&list=PLHam2S7509zKJ8B8HJk8bQbjZOvNfWT2m&index=4) <br>
+[Configuração Completa do Exchange Online do Zero ao Avançado](https://www.youtube.com/watch?v=MDSutGz6Ank&list=PLHam2S7509zKJ8B8HJk8bQbjZOvNfWT2m&index=4) - Arquivamento de expansão automática <br>
 
 **Anotações e Limitações**
 
